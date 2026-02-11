@@ -8,7 +8,7 @@ export const portfolioData = {
     phone: "+91 7287035589",
     email: "lokeshreddypolu@gmail.com",
     linkedin: "https://www.linkedin.com/in/lokesh-reddy-polu-a35bb7233",
-    summary: "Flutter and Go developer with 2+ years of experience building end-to-end e-commerce and delivery applications for Android and iOS. Expert in payment gateway integration (PhonePe, Razorpay), custom wallet systems, and REST API integrations using Dio and Go/PostgreSQL backends. Skilled in state management (GetX, Provider), real-time delivery tracking, and high-engagement mobile experiences."
+    summary: "Flutter and Go developer with 3 years of experience building end-to-end e-commerce and delivery applications for Android and iOS. Expert in payment gateway integration (PhonePe, Razorpay), custom wallet systems, and REST API integrations using Dio and Go/PostgreSQL backends. Skilled in state management (GetX, Provider), real-time delivery tracking, and high-engagement mobile experiences."
   },
   skills: [
     {
@@ -19,12 +19,12 @@ export const portfolioData = {
     {
       category: "Backend & Database",
       icon: FaServer,
-      items: ["Go (Golang)", "PostgreSQL", "REST APIs", "Firebase Cloud Messaging"]
+      items: ["Go (Golang)", "PostgreSQL", "Redis", "REST APIs", "Firebase Cloud Messaging"]
     },
     {
-      category: "Tools & Integrations",
+      category: "Tools & DevOps",
       icon: FaCode,
-      items: ["Git", "Payment Gateways (PhonePe, Razorpay)", "WebSockets", "Apache Pulsar"]
+      items: ["Git", "GitHub", "Postman", "Docker", "Payment Gateways", "WebSockets"]
     },
     {
       category: "Maps & Location",
@@ -37,7 +37,7 @@ export const portfolioData = {
       company: "Billion Bright Solutions LLP",
       role: "Software Developer",
       location: "Nellore, India",
-      period: "June 2023 – Present",
+      period: "Jan 2023 – Dec 2025",
       description: "Developed and maintained multiple fully functional e-commerce and delivery apps for Android and iOS.",
       achievements: [
         "Built end-to-end e-commerce flows with payment gateway integrations (PhonePe, Razorpay).",
@@ -52,19 +52,19 @@ export const portfolioData = {
       title: "Delivery App",
       description: "Delivery partner app with live order tracking, navigation, and proof of delivery.",
       tech: ["Flutter", "Go", "PostgreSQL", "OpenStreetMap", "WebSockets"],
-      image: "https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&q=80&w=1000" // Placeholder
+      image: "https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?auto=format&fit=crop&q=80&w=600" // Map interface
     },
     {
       title: "Business App",
       description: "Merchant app for managing products, orders, and payouts with push notifications.",
       tech: ["Flutter", "Go", "PostgreSQL", "FCM"],
-      image: null
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" // Analytics
     },
     {
       title: "E-commerce Template Suite",
       description: "Collection of reusable app templates with modular architecture and custom packages.",
-      tech: ["Flutter", "GetX", "Provider", "Dio"],
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000" // Placeholder
+      tech: ["Flutter", "Wallet System", "GetX", "Provider"],
+      image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=600" // Fashion
     }
   ],
   education: [
